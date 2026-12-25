@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" role="img" aria-label="Malik Asad, mobile and web developer">
+<defs><clipPath id="c"><rect width="1280" height="380" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="1280" height="380" fill="#161b22"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="72" y="190" font-size="96" font-weight="700" letter-spacing="-3" fill="#f5f5f2">Malik Asad</text>
+<text x="76" y="250" font-size="36" fill="#a3adb8">Mobile and web developer</text>
+</g>
+<g fill="none" stroke="#f5f5f2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="690" y="64" width="440" height="270" rx="16" fill="#0d1117"/>
+<path d="M690 112H1130" stroke="#3a434d"/>
+<path d="M716 88h.1M738 88h.1M760 88h.1" stroke-width="9" stroke="#6b7683"/>
+<path d="M716 176H1000M716 236H1000M716 296H1000M780 112V334M870 112V334" stroke="#252c34"/>
+<path d="M752 290C752 220 836 262 852 206S930 176 950 150" stroke="#ffb547" stroke-width="5" stroke-dasharray="2 13"/>
+<circle cx="752" cy="292" r="10" fill="#0d1117" stroke="#ffb547" stroke-width="5"/>
+<circle cx="952" cy="146" r="10" fill="#ffb547" stroke="#ffb547"/>
+<rect x="1016" y="104" width="184" height="330" rx="28" fill="#161b22"/>
+<path d="M1088 126H1128" stroke="#6b7683" stroke-width="5"/>
+<circle cx="1108" cy="196" r="24" stroke="#ffb547" stroke-width="5"/>
+<path d="M1108 156v-6M1108 242v-6M1068 196h-6M1154 196h-6M1080 168l-4-4M1140 228l-4-4M1136 168l4-4M1076 228l4-4" stroke="#ffb547" stroke-width="5"/>
+<path d="M1042 316C1062 316 1066 284 1088 284S1116 304 1132 304 1154 272 1174 272"/>
+<path d="M1042 352H1174" stroke="#3a434d"/>
+</g></g></svg>
