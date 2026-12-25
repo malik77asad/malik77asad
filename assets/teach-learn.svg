@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" role="img" aria-label="Teach Learn: Helps students and parents find a home tutor">
+<rect width="1280" height="260" rx="20" fill="#161b22"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="72" y="108" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#f5f5f2">Teach Learn</text>
+<text x="74" y="162" font-size="33" fill="#c9d0d8">Helps students and parents find a home tutor</text>
+<text x="74" y="210" font-size="28" fill="#8fd6a4">Flutter, Firebase, Riverpod</text>
+</g>
+<g fill="none" stroke="#f5f5f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1090 84C1060 64 1010 62 972 72V188C1010 178 1060 180 1090 200 1120 180 1170 178 1208 188V72C1170 62 1120 64 1090 84ZM1090 84V200"/>
+<path d="M1000 104q34-4 62 8M1000 136q34-4 62 8" stroke="#3a434d"/>
+<path d="M1122 132l18 18 36-42" stroke="#8fd6a4" stroke-width="6"/></g></svg>
