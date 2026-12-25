@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" role="img" aria-label="Soon Campus: School management for Android and web">
+<rect width="1280" height="260" rx="20" fill="#161b22"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="72" y="108" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#f5f5f2">Soon Campus</text>
+<text x="74" y="162" font-size="33" fill="#c9d0d8">School management for Android and web</text>
+<text x="74" y="210" font-size="28" fill="#c9a7ff">Flutter, Firebase</text>
+</g>
+<g fill="none" stroke="#f5f5f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M968 204V120H1040M1212 204V120H1140M1040 204V104L1090 68 1140 104V204M950 204H1230"/>
+<path d="M1090 68V34h36l-10 10 10 10H1090" stroke="#c9a7ff"/>
+<circle cx="1090" cy="118" r="13" stroke="#c9a7ff"/>
+<path d="M1074 204V160H1106V204"/>
+<path d="M990 146h28M990 174h28M1162 146h28M1162 174h28" stroke="#c9a7ff"/></g></svg>
